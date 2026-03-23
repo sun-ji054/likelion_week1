@@ -1,0 +1,100 @@
+:root {
+            --main-orange: #f38d31; /* 로고의 메인 오렌지색 */
+            --bg-color: #fdfbf9;
+            --card-bg: #ffffff;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .logo-placeholder {
+            width: 20rem;
+            color: var(--main-orange);
+            margin-top: 1rem;
+            margin-bottom: 3px;
+        }
+
+        .team-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .member-card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border-top: 5px solid var(--main-orange);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .member-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .role-tag {
+            display: inline-block;
+            background: #fff0e0;
+            color: var(--main-orange);
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            width: fit-content;
+        }
+
+        .member-name {
+            font-size: 1.5rem;
+            margin: 0 0 5px 0;
+        }
+
+        .member-info {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .hobby {
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .resolution {
+            font-style: italic;
+            font-size: 0.95rem;
+            color: #555;
+            border-left: 3px solid #eee;
+            padding-left: 10px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            color: #aaa;
+            font-size: 0.8rem;
+        }
+.font {
+  font-family: serif;
+}
